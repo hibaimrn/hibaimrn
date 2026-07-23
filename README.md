@@ -2,11 +2,11 @@
 
 # HIBA IMRAN
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&duration=3500&pause=2000&color=FF6B35&center=true&width=1000&lines=AI+%26+LLM+Engineer;Full+Stack+Developer;Data+Scientist;Building+Intelligent+Solutions" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&duration=3500&pause=2000&color=FF6B35&center=true&width=1000&lines=AI+Product+Engineer;LLM+%26+Agentic+AI+Specialist;Data+Engineer;Building+Intelligent+Solutions" alt="Typing Animation" />
 
 ---
 
-### Data-Driven Engineer | AI Product Engineering | LLM Specialist
+### AI Product Engineer | LLM Expert | Agentic AI Developer | Data Engineer
 
 **Building AI-powered workflows and intelligent solutions at scale**
 
@@ -29,9 +29,9 @@
 
 ## PROFESSIONAL SUMMARY
 
-Data-driven engineer with hands-on expertise in **AI product engineering**, **LLM evaluation pipelines**, and **content generation automation**. Proven track record translating product requirements into robust technical solutions using Python, prompt engineering, and AI tooling. 
+AI Product Engineer specializing in **LLM applications**, **Agentic AI systems**, and **data engineering**. Expert in building production-grade AI workflows, designing LLM evaluation frameworks, and automating intelligent content generation at scale. Proven track record translating complex product requirements into robust technical solutions using Python, prompt engineering, Claude API, and modern AI tooling.
 
-**Promoted to Associate II within three months** at Data Science Dojo, demonstrating rapid impact and technical excellence.
+**Promoted to Associate II within three months** at Data Science Dojo, demonstrating rapid impact and technical excellence in AI product delivery.
 
 ---
 
@@ -44,13 +44,14 @@ Data-driven engineer with hands-on expertise in **AI product engineering**, **LL
   <tr>
     <td width="60%">
 
-**AI Product Engineering & Content Generation**
-- Built end-to-end AI content generation pipelines using Claude and Python, shipping 20+ deliverables
-- Designed and maintained LLM evaluation frameworks for quality assurance across AI outputs
-- Automated feedback analysis workflows, reducing manual review time by 50%
+**AI Product Engineering & LLM Specialization**
+- Built end-to-end AI content generation pipelines using Claude API and Python, shipping 20+ production deliverables
+- Designed and maintained advanced LLM evaluation frameworks for quality assurance across AI outputs
+- Engineered agentic workflows and prompt optimization systems for improved LLM performance
+- Automated feedback analysis pipelines using Claude, reducing manual review time by 50%
 - Refined QA checkpoints across AI-generated content, cutting review cycles by 60%
-- Collaborated with cross-functional teams on AI learning product optimization
-- Tracked metrics using JIRA and delivered data-informed process improvements
+- Collaborated with cross-functional teams on AI product strategy and optimization
+- Managed data pipelines and metrics tracking for continuous improvement
 
 **Key Metrics:**
 - 20+ production deliverables shipped
@@ -191,37 +192,41 @@ Data-driven engineer with hands-on expertise in **AI product engineering**, **LL
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <h4>AI & Machine Learning</h4>
+      <h4>AI Product Engineering & LLM</h4>
       <p>
-        LLMs • Prompt Engineering • LangChain • Claude API • OpenAI API<br/>
-        TensorFlow • YOLOv8/v11 • Model Context Protocol • Agentic AI<br/>
-        Vector Databases • LLM Evaluation • Computer Vision
+        <strong>LLMs • Prompt Engineering • Agentic AI • LangGraph • LangChain</strong><br/>
+        Claude API • OpenAI API • Model Context Protocol<br/>
+        LLM Evaluation Frameworks • Prompt Optimization • AI Workflow Design<br/>
+        Vector Databases • RAG Systems • Fine-tuning
       </p>
     </td>
     <td width="50%" align="center">
-      <h4>Languages & Data</h4>
+      <h4>Data Engineering & ML</h4>
       <p>
-        Python • SQL • JavaScript • C++<br/>
-        Pandas • NumPy • Apache Spark • MongoDB<br/>
-        Data Analysis • ETL Pipelines
+        <strong>Python • SQL • Apache Spark • Data Pipelines</strong><br/>
+        Pandas • NumPy • Scikit-Learn<br/>
+        MongoDB • Snowflake • dbt<br/>
+        ETL/ELT • Data Architecture • Feature Engineering
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <h4>Frontend & Visualization</h4>
+      <h4>Computer Vision & ML Ops</h4>
       <p>
-        React • HTML5 • CSS3 • TailwindCSS<br/>
-        D3.js • Tableau • Google Data Studio<br/>
-        Interactive Dashboards • Data Visualization
+        TensorFlow • YOLOv8/v11 • Object Detection<br/>
+        Model Optimization • Inference Pipeline Design<br/>
+        Docker • JIRA • Git • Snowflake<br/>
+        Production ML Systems
       </p>
     </td>
     <td width="50%" align="center">
-      <h4>Backend & DevOps</h4>
+      <h4>Frontend & Visualization</h4>
       <p>
-        Flask • Node.js • Express<br/>
-        Git • Docker • JIRA • Snowflake<br/>
-        dbt • Database Design • System Architecture
+        React • JavaScript • HTML5 • CSS3<br/>
+        D3.js • Tableau • Google Data Studio<br/>
+        Interactive Dashboards • Data Visualization<br/>
+        Backend: Flask • Node.js • Express
       </p>
     </td>
   </tr>
@@ -295,17 +300,16 @@ Islamabad • 2021 – 2025
 
 <div align="center">
 
-### CONTRIBUTION METRICS
+### CONTRIBUTION OVERVIEW
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hibaimrn&theme=transparent&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&text_color=58a6ff&icon_color=FF6B35)
+- **Primary Languages**: Python, JavaScript, SQL
+- **Main Focus**: AI/ML Engineering, Full Stack Development
+- **Repository Count**: 15+ public projects
+- **Focus Areas**: LLMs, Computer Vision, Data Science
 
-### PROGRAMMING LANGUAGES
+### EXPLORE MY WORK
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hibaimrn&theme=transparent&layout=compact&hide_border=true&bg_color=0d1117&text_color=58a6ff)
-
-### CONTRIBUTION STREAK
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hibaimrn&theme=transparent&hide_border=true&background=0d1117&stroke=FF6B35)
+[View All Repositories](https://github.com/hibaimrn?tab=repositories) • [See Contributions](https://github.com/hibaimrn) • [Check Projects](https://github.com/hibaimrn?tab=projects)
 
 </div>
 
@@ -313,13 +317,13 @@ Islamabad • 2021 – 2025
 
 ## FEATURED REPOSITORIES
 
-| Repository | Description | Language | Stars |
-|---|---|---|---|
-| **SAFEAI** | AI surveillance system with YOLOv11 optimization | Python | ⭐⭐⭐ |
-| **Prompt Doctor** | LLM evaluation and optimization framework | Python | ⭐⭐ |
-| **Live Recommender** | Real-time recommendation engine with Spark | Python | ⭐⭐ |
-| **Mental Health Chatbot** | Conversational AI for wellness support | Python | ⭐⭐ |
-| **Sentiment Analysis** | Multi-modal NLP with deep learning | Python | ⭐⭐ |
+| Repository | Description | Tech |
+|---|---|---|
+| **SAFEAI** | AI surveillance system with YOLOv11 optimization | Python, Computer Vision |
+| **Prompt Doctor** | LLM evaluation and optimization framework | Python, Claude API |
+| **Live Recommender** | Real-time recommendation engine with Spark | Python, Apache Spark |
+| **Mental Health Chatbot** | Conversational AI for wellness support | Flask, NLP |
+| **Sentiment Analysis** | Multi-modal NLP with deep learning | TensorFlow, Python |
 
 ---
 
@@ -327,15 +331,15 @@ Islamabad • 2021 – 2025
 
 <div align="center">
 
-### What I'm Exploring
+### Current Focus & Expertise
 
 | Focus Area | Status | Details |
 |---|---|---|
-| **Advanced LLM Applications** | Active | Building agentic AI systems with LangGraph |
-| **Computer Vision Projects** | Active | Scaling YOLOv models for production use |
-| **Full-Stack AI Products** | Active | End-to-end AI product engineering |
-| **Open Source Contribution** | Ongoing | Contributing to ML and AI frameworks |
-| **LLM Evaluation Frameworks** | Active | Developing robust evaluation methodologies |
+| **Agentic AI Systems** | Active | Building multi-agent LLM systems with LangGraph |
+| **LLM Evaluation & Optimization** | Active | Production-grade prompt engineering & evaluation |
+| **Data Engineering Pipelines** | Active | Scalable data architectures for AI products |
+| **AI Product Development** | Active | End-to-end AI product strategy & delivery |
+| **Computer Vision at Scale** | Active | YOLOv optimization for production inference |
 
 </div>
 
@@ -354,14 +358,14 @@ Islamabad • 2021 – 2025
 
 <div align="center">
 
-I'm actively exploring opportunities in **AI engineering**, **LLM product development**, and **innovative ML applications**.
+I'm actively exploring opportunities in **AI Product Engineering**, **LLM-powered applications**, **Agentic AI systems**, and **Data Engineering**.
 
 ### Open To:
-- Collaborations on AI/LLM projects
-- Technical leadership and mentorship roles
-- AI product engineering positions
-- Research and development initiatives
-- Knowledge sharing and technical discussions
+- AI product engineering and LLM specialist roles
+- Agentic AI and multi-agent system development
+- LLM evaluation and optimization projects
+- Data engineering and ML Ops leadership
+- Technical mentorship and knowledge sharing
 
 ---
 
@@ -381,9 +385,11 @@ I'm actively exploring opportunities in **AI engineering**, **LLM product develo
 
 ---
 
-### PROFILE ANALYTICS
+### PROFILE STATS
 
-![Profile Views](https://komarev.com/ghpvc/?username=hibaimrn&color=FF6B35&style=flat-square&label=PROFILE+VIEWS)
+<p align="center">
+Visitors: <strong>Tracking enabled</strong> • Last Updated: 2026
+</p>
 
 </div>
 
